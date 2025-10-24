@@ -1,4 +1,6 @@
 # Python代码行数统计工具
+<img width="1002" height="739" alt="image" src="https://github.com/user-attachments/assets/cd415c61-5a6b-416e-8d6c-7ef6f045da7e" />
+
 
 一个基于PyQt5的图形界面工具，用于统计Python文件的代码行数。
 
